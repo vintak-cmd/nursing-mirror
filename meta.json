@@ -1,48 +1,48 @@
 ﻿{
     "endpoint":  "https://raw.githubusercontent.com/vintak-cmd/nursing-mirror/main",
-    "updated_at":  "2026-12-07T06:30:22+08:00",
+    "updated_at":  "2026-12-08T06:30:21+08:00",
     "pages":  {
                   "hku-tf.html":  {
                                       "url":  "https://nursing.hku.hk/people/lecturers",
-                                      "bytes":  140732,
+                                      "bytes":  140724,
                                       "pushed":  "ok",
                                       "http_code":  "200"
                                   },
                   "cuhk-lec.html":  {
                                         "url":  "https://www.nur.cuhk.edu.hk/people/lecturers/",
-                                        "bytes":  197012,
+                                        "bytes":  197003,
                                         "pushed":  "ok",
                                         "http_code":  "200"
                                     },
                   "polyu-tc.html":  {
                                         "url":  "https://www.polyu.edu.hk/sn/about-sn/our-school/academic-staff/teaching-and-clinical-staff/",
-                                        "bytes":  202605,
+                                        "bytes":  202529,
                                         "pushed":  "ok",
-                                        "http_code":  "503"
+                                        "http_code":  "200"
                                     },
                   "hku-rf.html":  {
                                       "url":  "https://nursing.hku.hk/people/research-faculty",
-                                      "bytes":  86541,
+                                      "bytes":  86551,
                                       "pushed":  "ok",
                                       "http_code":  "200"
                                   },
                   "cuhk-prof.html":  {
                                          "url":  "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/",
-                                         "bytes":  261391,
+                                         "bytes":  261387,
                                          "pushed":  "ok",
                                          "http_code":  "200"
                                      },
                   "cuhk-pc.html":  {
                                        "url":  "https://www.nur.cuhk.edu.hk/people/professional-consultants/",
-                                       "bytes":  174900,
+                                       "bytes":  174894,
                                        "pushed":  "ok",
                                        "http_code":  "200"
                                    },
                   "polyu-prof.html":  {
                                           "url":  "https://www.polyu.edu.hk/sn/about-sn/our-school/academic-staff/professorial-staff/",
-                                          "bytes":  138518,
+                                          "bytes":  138442,
                                           "pushed":  "ok",
-                                          "http_code":  "503"
+                                          "http_code":  "200"
                                       }
               }
 }
