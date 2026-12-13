@@ -1,16 +1,16 @@
 ﻿{
     "endpoint":  "https://raw.githubusercontent.com/vintak-cmd/nursing-mirror/main",
-    "updated_at":  "2026-12-13T06:30:11+08:00",
+    "updated_at":  "2026-12-14T06:30:23+08:00",
     "pages":  {
                   "hku-tf.html":  {
                                       "url":  "https://nursing.hku.hk/people/lecturers",
-                                      "bytes":  140720,
+                                      "bytes":  140716,
                                       "pushed":  "ok",
                                       "http_code":  "200"
                                   },
                   "cuhk-lec.html":  {
                                         "url":  "https://www.nur.cuhk.edu.hk/people/lecturers/",
-                                        "bytes":  197009,
+                                        "bytes":  197010,
                                         "pushed":  "ok",
                                         "http_code":  "200"
                                     },
@@ -22,19 +22,19 @@
                                     },
                   "hku-rf.html":  {
                                       "url":  "https://nursing.hku.hk/people/research-faculty",
-                                      "bytes":  86535,
+                                      "bytes":  86545,
                                       "pushed":  "ok",
                                       "http_code":  "200"
                                   },
                   "cuhk-prof.html":  {
                                          "url":  "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/",
-                                         "bytes":  261382,
+                                         "bytes":  261390,
                                          "pushed":  "ok",
                                          "http_code":  "200"
                                      },
                   "cuhk-pc.html":  {
                                        "url":  "https://www.nur.cuhk.edu.hk/people/professional-consultants/",
-                                       "bytes":  174898,
+                                       "bytes":  174899,
                                        "pushed":  "ok",
                                        "http_code":  "200"
                                    },
