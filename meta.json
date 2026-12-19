@@ -1,16 +1,16 @@
 ﻿{
     "endpoint":  "https://raw.githubusercontent.com/vintak-cmd/nursing-mirror/main",
-    "updated_at":  "2026-12-18T06:30:36+08:00",
+    "updated_at":  "2026-12-20T06:30:38+08:00",
     "pages":  {
                   "hku-tf.html":  {
                                       "url":  "https://nursing.hku.hk/people/lecturers",
-                                      "bytes":  140724,
+                                      "bytes":  140718,
                                       "pushed":  "ok",
                                       "http_code":  "200"
                                   },
                   "cuhk-lec.html":  {
                                         "url":  "https://www.nur.cuhk.edu.hk/people/lecturers/",
-                                        "bytes":  197009,
+                                        "bytes":  197008,
                                         "pushed":  "ok",
                                         "http_code":  "200"
                                     },
@@ -28,13 +28,13 @@
                                   },
                   "cuhk-prof.html":  {
                                          "url":  "https://www.nur.cuhk.edu.hk/people/professoriate-academic-staff/",
-                                         "bytes":  261387,
+                                         "bytes":  261388,
                                          "pushed":  "ok",
                                          "http_code":  "200"
                                      },
                   "cuhk-pc.html":  {
                                        "url":  "https://www.nur.cuhk.edu.hk/people/professional-consultants/",
-                                       "bytes":  174895,
+                                       "bytes":  174898,
                                        "pushed":  "ok",
                                        "http_code":  "200"
                                    },
