@@ -1,10 +1,10 @@
 ﻿{
     "endpoint":  "https://raw.githubusercontent.com/vintak-cmd/nursing-mirror/main",
-    "updated_at":  "2026-12-26T06:30:17+08:00",
+    "updated_at":  "2026-12-27T06:30:28+08:00",
     "pages":  {
                   "hku-tf.html":  {
                                       "url":  "https://nursing.hku.hk/people/lecturers",
-                                      "bytes":  140726,
+                                      "bytes":  140734,
                                       "pushed":  "ok",
                                       "http_code":  "200"
                                   },
@@ -22,7 +22,7 @@
                                     },
                   "hku-rf.html":  {
                                       "url":  "https://nursing.hku.hk/people/research-faculty",
-                                      "bytes":  86533,
+                                      "bytes":  86539,
                                       "pushed":  "ok",
                                       "http_code":  "200"
                                   },
